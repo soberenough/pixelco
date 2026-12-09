@@ -14,7 +14,7 @@ stripe:
 
 strategy:
   kill_after: 12           # items with no sales before a lane is shut down
-  max_items_per_day: 8
+  max_items_per_day: 0     # paused 2026-12-08: 76 items, no real sales; focus on selling, not making
   explore: 0.15            # share of daily slots that test every live lane
 
 ads:
